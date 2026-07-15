@@ -1,0 +1,55 @@
+name: "Bug Report"
+description: "Report a bug or unexpected behavior"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "感谢反馈！请填写以下信息帮助我定位问题。"
+  - type: textarea
+    id: description
+    attributes:
+      label: "问题描述"
+      description: "清晰简洁地描述问题"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤"
+      description: "提供复现问题的具体步骤"
+      placeholder: |
+        1. 输入了...
+        2. 要求执行...
+        3. 期望产出...
+        4. 实际结果是...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "期望行为"
+      description: "你期望的正确行为是什么"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "实际行为"
+      description: "实际发生了什么，如有截图请附上"
+    validations:
+      required: true
+  - type: input
+    id: phase
+    attributes:
+      label: "涉及阶段"
+      description: "问题发生在哪个阶段？(需求分析/产品设计/原型/架构/数据库/前端/发布)"
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: "补充信息"
+      description: "任何有助于排查的额外信息"
+    validations:
+      required: false

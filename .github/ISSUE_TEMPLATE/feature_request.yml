@@ -1,0 +1,51 @@
+name: "Feature Request"
+description: "Suggest a new capability or improvement"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "感谢提议！好的想法能让这个工具变得更好。"
+  - type: textarea
+    id: problem
+    attributes:
+      label: "要解决的问题"
+      description: "这个功能解决什么痛点或需求？"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: "期望的方案"
+      description: "你期望这个功能如何实现？产出什么？"
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: "相关阶段"
+      options:
+        - "需求分析"
+        - "产品设计"
+        - "原型设计"
+        - "技术架构"
+        - "数据库设计"
+        - "前端开发"
+        - "发布部署"
+        - "全新阶段"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "替代方案"
+      description: "是否有其他方式能满足同样需求？"
+    validations:
+      required: false
+  - type: textarea
+    id: examples
+    attributes:
+      label: "参考案例"
+      description: "有无类似产品/工具的实现可以参考？"
+    validations:
+      required: false
